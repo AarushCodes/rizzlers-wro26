@@ -1,0 +1,40 @@
+{
+  "panel_a": {
+    "query_frag": 0,
+    "candidates": [
+      {
+        "correct": true,
+        "residual_mm": 0.20835386098400166,
+        "contact_mm": 56.0
+      },
+      {
+        "correct": false,
+        "residual_mm": 0.3794166658407478,
+        "contact_mm": 26.5
+      },
+      {
+        "correct": false,
+        "residual_mm": 0.43021730443609657,
+        "contact_mm": 26.0
+      },
+      {
+        "correct": false,
+        "residual_mm": 0.47745926141518397,
+        "contact_mm": 23.5
+      }
+    ]
+  },
+  "panel_b": {
+    "triangle": [
+      0,
+      1,
+      4
+    ],
+    "true_loop_mm": 1.530555893832145e-13,
+    "true_loop_deg": 2.842170943040401e-14,
+    "broken_loop_mm": 401.0224722433913,
+    "broken_loop_deg": 96.93751040990685
+  },
+  "tag": "MEASURED",
+  "set": "set_00"
+}

@@ -1,0 +1,30 @@
+{
+  "xcorr": {
+    "pairwise_tpr": 0.7086614173228346,
+    "topology_full": 8,
+    "topology_correct_or_gap": 8,
+    "completeness": 1.0,
+    "wrong_seams": 30
+  },
+  "dp": {
+    "pairwise_tpr": 0.5039370078740157,
+    "topology_full": 8,
+    "topology_correct_or_gap": 9,
+    "completeness": 0.9226190476190476,
+    "wrong_seams": 5
+  },
+  "contact": {
+    "pairwise_tpr": 0.6614173228346457,
+    "topology_full": 11,
+    "topology_correct_or_gap": 11,
+    "completeness": 1.0,
+    "wrong_seams": 1
+  },
+  "camera_robustness": {
+    "topology_full": 12,
+    "topology_correct_or_gap": 12,
+    "completeness": 1.0,
+    "wrong_seams": 0,
+    "note": "contact matcher on photometric-degraded input (blur+noise+non-uniform backlight)"
+  }
+}

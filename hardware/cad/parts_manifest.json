@@ -1,0 +1,1141 @@
+[
+  {
+    "name": "baseboard_plywood",
+    "class": "Bought",
+    "color": [
+      0.81,
+      0.64,
+      0.4
+    ],
+    "material": "wood",
+    "explode": [
+      0,
+      0,
+      -60
+    ],
+    "subsystem": "frame",
+    "stl": "deliverables/cad_stl/baseboard_plywood.stl"
+  },
+  {
+    "name": "upright_2020_L",
+    "class": "Bought",
+    "color": [
+      0.8,
+      0.81,
+      0.84
+    ],
+    "material": "alu",
+    "explode": [
+      -30,
+      40,
+      0
+    ],
+    "subsystem": "frame",
+    "stl": "deliverables/cad_stl/upright_2020_L.stl"
+  },
+  {
+    "name": "gusset_L",
+    "class": "Printed (PLA)",
+    "color": [
+      0.91,
+      0.55,
+      0.2
+    ],
+    "material": "pla",
+    "explode": [
+      -30,
+      -30,
+      0
+    ],
+    "subsystem": "frame",
+    "stl": "deliverables/cad_stl/gusset_L.stl"
+  },
+  {
+    "name": "insert_gusset_L_1",
+    "class": "Bought",
+    "color": [
+      0.85,
+      0.66,
+      0.3
+    ],
+    "material": "brass",
+    "explode": [
+      -30,
+      -30,
+      40
+    ],
+    "subsystem": "inserts",
+    "stl": "deliverables/cad_stl/insert_gusset_L_1.stl"
+  },
+  {
+    "name": "insert_gusset_L_2",
+    "class": "Bought",
+    "color": [
+      0.85,
+      0.66,
+      0.3
+    ],
+    "material": "brass",
+    "explode": [
+      -30,
+      -30,
+      40
+    ],
+    "subsystem": "inserts",
+    "stl": "deliverables/cad_stl/insert_gusset_L_2.stl"
+  },
+  {
+    "name": "upright_2020_R",
+    "class": "Bought",
+    "color": [
+      0.8,
+      0.81,
+      0.84
+    ],
+    "material": "alu",
+    "explode": [
+      30,
+      40,
+      0
+    ],
+    "subsystem": "frame",
+    "stl": "deliverables/cad_stl/upright_2020_R.stl"
+  },
+  {
+    "name": "gusset_R",
+    "class": "Printed (PLA)",
+    "color": [
+      0.91,
+      0.55,
+      0.2
+    ],
+    "material": "pla",
+    "explode": [
+      30,
+      -30,
+      0
+    ],
+    "subsystem": "frame",
+    "stl": "deliverables/cad_stl/gusset_R.stl"
+  },
+  {
+    "name": "insert_gusset_R_1",
+    "class": "Bought",
+    "color": [
+      0.85,
+      0.66,
+      0.3
+    ],
+    "material": "brass",
+    "explode": [
+      30,
+      -30,
+      40
+    ],
+    "subsystem": "inserts",
+    "stl": "deliverables/cad_stl/insert_gusset_R_1.stl"
+  },
+  {
+    "name": "insert_gusset_R_2",
+    "class": "Bought",
+    "color": [
+      0.85,
+      0.66,
+      0.3
+    ],
+    "material": "brass",
+    "explode": [
+      30,
+      -30,
+      40
+    ],
+    "subsystem": "inserts",
+    "stl": "deliverables/cad_stl/insert_gusset_R_2.stl"
+  },
+  {
+    "name": "rear_crossbeam_2020",
+    "class": "Bought",
+    "color": [
+      0.8,
+      0.81,
+      0.84
+    ],
+    "material": "alu",
+    "explode": [
+      0,
+      60,
+      60
+    ],
+    "subsystem": "frame",
+    "stl": "deliverables/cad_stl/rear_crossbeam_2020.stl"
+  },
+  {
+    "name": "Yrail_2020_L",
+    "class": "Bought",
+    "color": [
+      0.8,
+      0.81,
+      0.84
+    ],
+    "material": "alu",
+    "explode": [
+      -45,
+      0,
+      70
+    ],
+    "subsystem": "yaxis",
+    "stl": "deliverables/cad_stl/Yrail_2020_L.stl"
+  },
+  {
+    "name": "Yrail_2020_R",
+    "class": "Bought",
+    "color": [
+      0.8,
+      0.81,
+      0.84
+    ],
+    "material": "alu",
+    "explode": [
+      45,
+      0,
+      70
+    ],
+    "subsystem": "yaxis",
+    "stl": "deliverables/cad_stl/Yrail_2020_R.stl"
+  },
+  {
+    "name": "front_tiebeam_2020",
+    "class": "Bought",
+    "color": [
+      0.8,
+      0.81,
+      0.84
+    ],
+    "material": "alu",
+    "explode": [
+      0,
+      -60,
+      70
+    ],
+    "subsystem": "frame",
+    "stl": "deliverables/cad_stl/front_tiebeam_2020.stl"
+  },
+  {
+    "name": "led_housing_tray",
+    "class": "Printed (PLA)",
+    "color": [
+      0.91,
+      0.55,
+      0.2
+    ],
+    "material": "pla",
+    "explode": [
+      0,
+      0,
+      -25
+    ],
+    "subsystem": "bed",
+    "stl": "deliverables/cad_stl/led_housing_tray.stl"
+  },
+  {
+    "name": "led_strip",
+    "class": "Bought",
+    "color": [
+      0.97,
+      0.97,
+      0.8
+    ],
+    "material": "led",
+    "explode": [
+      0,
+      0,
+      -10
+    ],
+    "subsystem": "bed",
+    "stl": "deliverables/cad_stl/led_strip.stl"
+  },
+  {
+    "name": "opal_acrylic_bed",
+    "class": "Bought",
+    "color": [
+      0.74,
+      0.88,
+      0.96
+    ],
+    "material": "acrylic",
+    "explode": [
+      0,
+      0,
+      30
+    ],
+    "subsystem": "bed",
+    "stl": "deliverables/cad_stl/opal_acrylic_bed.stl"
+  },
+  {
+    "name": "matte_surround",
+    "class": "Printed (PLA)",
+    "color": [
+      0.91,
+      0.55,
+      0.2
+    ],
+    "material": "pla",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "subsystem": "bed",
+    "stl": "deliverables/cad_stl/matte_surround.stl"
+  },
+  {
+    "name": "tray_scatter_zone",
+    "class": "Printed (PLA)",
+    "color": [
+      0.91,
+      0.55,
+      0.2
+    ],
+    "material": "pla",
+    "explode": [
+      -40,
+      0,
+      60
+    ],
+    "subsystem": "trays",
+    "stl": "deliverables/cad_stl/tray_scatter_zone.stl"
+  },
+  {
+    "name": "tray_assembly_zone",
+    "class": "Printed (PLA)",
+    "color": [
+      0.91,
+      0.55,
+      0.2
+    ],
+    "material": "pla",
+    "explode": [
+      40,
+      0,
+      60
+    ],
+    "subsystem": "trays",
+    "stl": "deliverables/cad_stl/tray_assembly_zone.stl"
+  },
+  {
+    "name": "park_marker",
+    "class": "Printed (PLA)",
+    "color": [
+      0.91,
+      0.55,
+      0.2
+    ],
+    "material": "pla",
+    "explode": [
+      -40,
+      -40,
+      40
+    ],
+    "subsystem": "trays",
+    "stl": "deliverables/cad_stl/park_marker.stl"
+  },
+  {
+    "name": "Ycarriage_L",
+    "class": "Printed (PLA)",
+    "color": [
+      0.91,
+      0.55,
+      0.2
+    ],
+    "material": "pla",
+    "explode": [
+      -55,
+      0,
+      0
+    ],
+    "subsystem": "yaxis",
+    "stl": "deliverables/cad_stl/Ycarriage_L.stl"
+  },
+  {
+    "name": "vwheel_Y_L_-15",
+    "class": "Bought",
+    "color": [
+      0.07,
+      0.07,
+      0.08
+    ],
+    "material": "black",
+    "explode": [
+      -70,
+      0,
+      0
+    ],
+    "subsystem": "yaxis",
+    "stl": "deliverables/cad_stl/vwheel_Y_L_-15.stl"
+  },
+  {
+    "name": "vwheel_Y_L_15",
+    "class": "Bought",
+    "color": [
+      0.07,
+      0.07,
+      0.08
+    ],
+    "material": "black",
+    "explode": [
+      -70,
+      0,
+      0
+    ],
+    "subsystem": "yaxis",
+    "stl": "deliverables/cad_stl/vwheel_Y_L_15.stl"
+  },
+  {
+    "name": "insert_Yc_L",
+    "class": "Bought",
+    "color": [
+      0.85,
+      0.66,
+      0.3
+    ],
+    "material": "brass",
+    "explode": [
+      -55,
+      30,
+      0
+    ],
+    "subsystem": "inserts",
+    "stl": "deliverables/cad_stl/insert_Yc_L.stl"
+  },
+  {
+    "name": "Ycarriage_R",
+    "class": "Printed (PLA)",
+    "color": [
+      0.91,
+      0.55,
+      0.2
+    ],
+    "material": "pla",
+    "explode": [
+      55,
+      0,
+      0
+    ],
+    "subsystem": "yaxis",
+    "stl": "deliverables/cad_stl/Ycarriage_R.stl"
+  },
+  {
+    "name": "vwheel_Y_R_-15",
+    "class": "Bought",
+    "color": [
+      0.07,
+      0.07,
+      0.08
+    ],
+    "material": "black",
+    "explode": [
+      70,
+      0,
+      0
+    ],
+    "subsystem": "yaxis",
+    "stl": "deliverables/cad_stl/vwheel_Y_R_-15.stl"
+  },
+  {
+    "name": "vwheel_Y_R_15",
+    "class": "Bought",
+    "color": [
+      0.07,
+      0.07,
+      0.08
+    ],
+    "material": "black",
+    "explode": [
+      70,
+      0,
+      0
+    ],
+    "subsystem": "yaxis",
+    "stl": "deliverables/cad_stl/vwheel_Y_R_15.stl"
+  },
+  {
+    "name": "insert_Yc_R",
+    "class": "Bought",
+    "color": [
+      0.85,
+      0.66,
+      0.3
+    ],
+    "material": "brass",
+    "explode": [
+      55,
+      30,
+      0
+    ],
+    "subsystem": "inserts",
+    "stl": "deliverables/cad_stl/insert_Yc_R.stl"
+  },
+  {
+    "name": "nema17_Y",
+    "class": "Bought",
+    "color": [
+      0.11,
+      0.11,
+      0.13
+    ],
+    "material": "motor",
+    "explode": [
+      40,
+      70,
+      30
+    ],
+    "subsystem": "yaxis",
+    "stl": "deliverables/cad_stl/nema17_Y.stl"
+  },
+  {
+    "name": "pulley_Y",
+    "class": "Bought",
+    "color": [
+      0.62,
+      0.64,
+      0.67
+    ],
+    "material": "steel",
+    "explode": [
+      40,
+      50,
+      30
+    ],
+    "subsystem": "yaxis",
+    "stl": "deliverables/cad_stl/pulley_Y.stl"
+  },
+  {
+    "name": "idler_Y",
+    "class": "Bought",
+    "color": [
+      0.62,
+      0.64,
+      0.67
+    ],
+    "material": "steel",
+    "explode": [
+      40,
+      -50,
+      30
+    ],
+    "subsystem": "yaxis",
+    "stl": "deliverables/cad_stl/idler_Y.stl"
+  },
+  {
+    "name": "belt_Y",
+    "class": "Bought",
+    "color": [
+      0.07,
+      0.07,
+      0.08
+    ],
+    "material": "black",
+    "explode": [
+      60,
+      0,
+      0
+    ],
+    "subsystem": "yaxis",
+    "stl": "deliverables/cad_stl/belt_Y.stl"
+  },
+  {
+    "name": "endstop_Y",
+    "class": "Bought",
+    "color": [
+      0.09,
+      0.34,
+      0.2
+    ],
+    "material": "pcb",
+    "explode": [
+      45,
+      30,
+      20
+    ],
+    "subsystem": "yaxis",
+    "stl": "deliverables/cad_stl/endstop_Y.stl"
+  },
+  {
+    "name": "Xbeam_2020",
+    "class": "Bought",
+    "color": [
+      0.8,
+      0.81,
+      0.84
+    ],
+    "material": "alu",
+    "explode": [
+      0,
+      0,
+      -20
+    ],
+    "subsystem": "xaxis",
+    "stl": "deliverables/cad_stl/Xbeam_2020.stl"
+  },
+  {
+    "name": "Xcarriage_plate",
+    "class": "Printed (PLA)",
+    "color": [
+      0.91,
+      0.55,
+      0.2
+    ],
+    "material": "pla",
+    "explode": [
+      0,
+      -55,
+      -30
+    ],
+    "subsystem": "xaxis",
+    "stl": "deliverables/cad_stl/Xcarriage_plate.stl"
+  },
+  {
+    "name": "vwheel_X_-20",
+    "class": "Bought",
+    "color": [
+      0.07,
+      0.07,
+      0.08
+    ],
+    "material": "black",
+    "explode": [
+      0,
+      -75,
+      -30
+    ],
+    "subsystem": "xaxis",
+    "stl": "deliverables/cad_stl/vwheel_X_-20.stl"
+  },
+  {
+    "name": "vwheel_X_20",
+    "class": "Bought",
+    "color": [
+      0.07,
+      0.07,
+      0.08
+    ],
+    "material": "black",
+    "explode": [
+      0,
+      -75,
+      -30
+    ],
+    "subsystem": "xaxis",
+    "stl": "deliverables/cad_stl/vwheel_X_20.stl"
+  },
+  {
+    "name": "insert_Xc",
+    "class": "Bought",
+    "color": [
+      0.85,
+      0.66,
+      0.3
+    ],
+    "material": "brass",
+    "explode": [
+      0,
+      -55,
+      -55
+    ],
+    "subsystem": "inserts",
+    "stl": "deliverables/cad_stl/insert_Xc.stl"
+  },
+  {
+    "name": "nema17_X",
+    "class": "Bought",
+    "color": [
+      0.11,
+      0.11,
+      0.13
+    ],
+    "material": "motor",
+    "explode": [
+      -70,
+      0,
+      -10
+    ],
+    "subsystem": "xaxis",
+    "stl": "deliverables/cad_stl/nema17_X.stl"
+  },
+  {
+    "name": "pulley_X",
+    "class": "Bought",
+    "color": [
+      0.62,
+      0.64,
+      0.67
+    ],
+    "material": "steel",
+    "explode": [
+      -55,
+      0,
+      -10
+    ],
+    "subsystem": "xaxis",
+    "stl": "deliverables/cad_stl/pulley_X.stl"
+  },
+  {
+    "name": "idler_X",
+    "class": "Bought",
+    "color": [
+      0.62,
+      0.64,
+      0.67
+    ],
+    "material": "steel",
+    "explode": [
+      55,
+      0,
+      -10
+    ],
+    "subsystem": "xaxis",
+    "stl": "deliverables/cad_stl/idler_X.stl"
+  },
+  {
+    "name": "belt_X",
+    "class": "Bought",
+    "color": [
+      0.07,
+      0.07,
+      0.08
+    ],
+    "material": "black",
+    "explode": [
+      0,
+      -20,
+      -10
+    ],
+    "subsystem": "xaxis",
+    "stl": "deliverables/cad_stl/belt_X.stl"
+  },
+  {
+    "name": "endstop_X",
+    "class": "Bought",
+    "color": [
+      0.09,
+      0.34,
+      0.2
+    ],
+    "material": "pcb",
+    "explode": [
+      -55,
+      0,
+      20
+    ],
+    "subsystem": "xaxis",
+    "stl": "deliverables/cad_stl/endstop_X.stl"
+  },
+  {
+    "name": "z_servo_bracket",
+    "class": "Printed (PLA)",
+    "color": [
+      0.91,
+      0.55,
+      0.2
+    ],
+    "material": "pla",
+    "explode": [
+      0,
+      -40,
+      -60
+    ],
+    "subsystem": "head",
+    "stl": "deliverables/cad_stl/z_servo_bracket.stl"
+  },
+  {
+    "name": "mg996r_Z",
+    "class": "Bought",
+    "color": [
+      0.11,
+      0.11,
+      0.13
+    ],
+    "material": "motor",
+    "explode": [
+      35,
+      -40,
+      -60
+    ],
+    "subsystem": "head",
+    "stl": "deliverables/cad_stl/mg996r_Z.stl"
+  },
+  {
+    "name": "z_slide",
+    "class": "Printed (PLA)",
+    "color": [
+      0.91,
+      0.55,
+      0.2
+    ],
+    "material": "pla",
+    "explode": [
+      0,
+      -40,
+      -85
+    ],
+    "subsystem": "head",
+    "stl": "deliverables/cad_stl/z_slide.stl"
+  },
+  {
+    "name": "z_lever",
+    "class": "Printed (PLA)",
+    "color": [
+      0.91,
+      0.55,
+      0.2
+    ],
+    "material": "pla",
+    "explode": [
+      35,
+      -40,
+      -70
+    ],
+    "subsystem": "head",
+    "stl": "deliverables/cad_stl/z_lever.stl"
+  },
+  {
+    "name": "insert_z1",
+    "class": "Bought",
+    "color": [
+      0.85,
+      0.66,
+      0.3
+    ],
+    "material": "brass",
+    "explode": [
+      0,
+      -40,
+      -45
+    ],
+    "subsystem": "inserts",
+    "stl": "deliverables/cad_stl/insert_z1.stl"
+  },
+  {
+    "name": "theta_housing",
+    "class": "Printed (PLA)",
+    "color": [
+      0.91,
+      0.55,
+      0.2
+    ],
+    "material": "pla",
+    "explode": [
+      0,
+      -40,
+      -110
+    ],
+    "subsystem": "head",
+    "stl": "deliverables/cad_stl/theta_housing.stl"
+  },
+  {
+    "name": "theta_bearing",
+    "class": "Bought",
+    "color": [
+      0.62,
+      0.64,
+      0.67
+    ],
+    "material": "steel",
+    "explode": [
+      0,
+      -40,
+      -125
+    ],
+    "subsystem": "head",
+    "stl": "deliverables/cad_stl/theta_bearing.stl"
+  },
+  {
+    "name": "theta_pulley",
+    "class": "Printed (PLA)",
+    "color": [
+      0.91,
+      0.55,
+      0.2
+    ],
+    "material": "pla",
+    "explode": [
+      0,
+      -40,
+      -140
+    ],
+    "subsystem": "head",
+    "stl": "deliverables/cad_stl/theta_pulley.stl"
+  },
+  {
+    "name": "stepper_28byj_theta",
+    "class": "Bought",
+    "color": [
+      0.11,
+      0.11,
+      0.13
+    ],
+    "material": "motor",
+    "explode": [
+      -45,
+      -40,
+      -110
+    ],
+    "subsystem": "head",
+    "stl": "deliverables/cad_stl/stepper_28byj_theta.stl"
+  },
+  {
+    "name": "belt_theta",
+    "class": "Bought",
+    "color": [
+      0.07,
+      0.07,
+      0.08
+    ],
+    "material": "black",
+    "explode": [
+      -20,
+      -40,
+      -125
+    ],
+    "subsystem": "head",
+    "stl": "deliverables/cad_stl/belt_theta.stl"
+  },
+  {
+    "name": "gripper_body",
+    "class": "Printed (PLA)",
+    "color": [
+      0.91,
+      0.55,
+      0.2
+    ],
+    "material": "pla",
+    "explode": [
+      0,
+      -40,
+      -160
+    ],
+    "subsystem": "gripper",
+    "stl": "deliverables/cad_stl/gripper_body.stl"
+  },
+  {
+    "name": "mg90s_gripper",
+    "class": "Bought",
+    "color": [
+      0.11,
+      0.11,
+      0.13
+    ],
+    "material": "motor",
+    "explode": [
+      0,
+      -70,
+      -160
+    ],
+    "subsystem": "gripper",
+    "stl": "deliverables/cad_stl/mg90s_gripper.stl"
+  },
+  {
+    "name": "finger_L",
+    "class": "Printed (PLA)",
+    "color": [
+      0.91,
+      0.55,
+      0.2
+    ],
+    "material": "pla",
+    "explode": [
+      -50,
+      -40,
+      -185
+    ],
+    "subsystem": "gripper",
+    "stl": "deliverables/cad_stl/finger_L.stl"
+  },
+  {
+    "name": "tpu_pad_L",
+    "class": "Printed (TPU)",
+    "color": [
+      0.16,
+      0.16,
+      0.19
+    ],
+    "material": "tpu",
+    "explode": [
+      -64,
+      -40,
+      -185
+    ],
+    "subsystem": "gripper",
+    "stl": "deliverables/cad_stl/tpu_pad_L.stl"
+  },
+  {
+    "name": "insert_finger_L",
+    "class": "Bought",
+    "color": [
+      0.85,
+      0.66,
+      0.3
+    ],
+    "material": "brass",
+    "explode": [
+      -50,
+      -40,
+      -160
+    ],
+    "subsystem": "inserts",
+    "stl": "deliverables/cad_stl/insert_finger_L.stl"
+  },
+  {
+    "name": "finger_R",
+    "class": "Printed (PLA)",
+    "color": [
+      0.91,
+      0.55,
+      0.2
+    ],
+    "material": "pla",
+    "explode": [
+      50,
+      -40,
+      -185
+    ],
+    "subsystem": "gripper",
+    "stl": "deliverables/cad_stl/finger_R.stl"
+  },
+  {
+    "name": "tpu_pad_R",
+    "class": "Printed (TPU)",
+    "color": [
+      0.16,
+      0.16,
+      0.19
+    ],
+    "material": "tpu",
+    "explode": [
+      64,
+      -40,
+      -185
+    ],
+    "subsystem": "gripper",
+    "stl": "deliverables/cad_stl/tpu_pad_R.stl"
+  },
+  {
+    "name": "insert_finger_R",
+    "class": "Bought",
+    "color": [
+      0.85,
+      0.66,
+      0.3
+    ],
+    "material": "brass",
+    "explode": [
+      50,
+      -40,
+      -160
+    ],
+    "subsystem": "inserts",
+    "stl": "deliverables/cad_stl/insert_finger_R.stl"
+  },
+  {
+    "name": "camera_riser_2020",
+    "class": "Bought",
+    "color": [
+      0.8,
+      0.81,
+      0.84
+    ],
+    "material": "alu",
+    "explode": [
+      40,
+      40,
+      30
+    ],
+    "subsystem": "vision",
+    "stl": "deliverables/cad_stl/camera_riser_2020.stl"
+  },
+  {
+    "name": "camera_boom_arm",
+    "class": "Printed (PLA)",
+    "color": [
+      0.91,
+      0.55,
+      0.2
+    ],
+    "material": "pla",
+    "explode": [
+      20,
+      20,
+      60
+    ],
+    "subsystem": "vision",
+    "stl": "deliverables/cad_stl/camera_boom_arm.stl"
+  },
+  {
+    "name": "camera_1080p_uvc",
+    "class": "Bought",
+    "color": [
+      0.07,
+      0.07,
+      0.08
+    ],
+    "material": "black",
+    "explode": [
+      0,
+      0,
+      90
+    ],
+    "subsystem": "vision",
+    "stl": "deliverables/cad_stl/camera_1080p_uvc.stl"
+  },
+  {
+    "name": "insert_boom",
+    "class": "Bought",
+    "color": [
+      0.85,
+      0.66,
+      0.3
+    ],
+    "material": "brass",
+    "explode": [
+      40,
+      40,
+      80
+    ],
+    "subsystem": "inserts",
+    "stl": "deliverables/cad_stl/insert_boom.stl"
+  },
+  {
+    "name": "ramps_enclosure",
+    "class": "Printed (PLA)",
+    "color": [
+      0.91,
+      0.55,
+      0.2
+    ],
+    "material": "pla",
+    "explode": [
+      60,
+      -60,
+      40
+    ],
+    "subsystem": "electronics",
+    "stl": "deliverables/cad_stl/ramps_enclosure.stl"
+  },
+  {
+    "name": "mega_ramps_pcb",
+    "class": "Bought",
+    "color": [
+      0.09,
+      0.34,
+      0.2
+    ],
+    "material": "pcb",
+    "explode": [
+      60,
+      -60,
+      10
+    ],
+    "subsystem": "electronics",
+    "stl": "deliverables/cad_stl/mega_ramps_pcb.stl"
+  }
+]

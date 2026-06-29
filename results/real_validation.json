@@ -1,0 +1,62 @@
+{
+  "summary": {
+    "label": "camera path = photometric-degradation stand-in (pending Lead A real photos)",
+    "n_sets": 6,
+    "clean": {
+      "detection_rate": 1.0,
+      "edge_label_acc": 0.9927536231884058,
+      "pairwise_tpr": 0.6822857697857697,
+      "completeness": 1.0
+    },
+    "camera": {
+      "detection_rate": 1.0,
+      "edge_label_acc": 0.9927536231884058,
+      "pairwise_tpr": 0.6328352203352203,
+      "completeness": 1.0
+    }
+  },
+  "per_set": [
+    {
+      "set_id": "set_00",
+      "clean_detection": 1.0,
+      "camera_detection": 1.0,
+      "clean_edge": 1.0,
+      "camera_edge": 1.0
+    },
+    {
+      "set_id": "set_01",
+      "clean_detection": 1.0,
+      "camera_detection": 1.0,
+      "clean_edge": 1.0,
+      "camera_edge": 1.0
+    },
+    {
+      "set_id": "set_02",
+      "clean_detection": 1.0,
+      "camera_detection": 1.0,
+      "clean_edge": 0.9565217391304348,
+      "camera_edge": 0.9565217391304348
+    },
+    {
+      "set_id": "set_03",
+      "clean_detection": 1.0,
+      "camera_detection": 1.0,
+      "clean_edge": 1.0,
+      "camera_edge": 1.0
+    },
+    {
+      "set_id": "set_04",
+      "clean_detection": 1.0,
+      "camera_detection": 1.0,
+      "clean_edge": 1.0,
+      "camera_edge": 1.0
+    },
+    {
+      "set_id": "set_05",
+      "clean_detection": 1.0,
+      "camera_detection": 1.0,
+      "clean_edge": 1.0,
+      "camera_edge": 1.0
+    }
+  ]
+}

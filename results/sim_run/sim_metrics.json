@@ -1,0 +1,9 @@
+{
+  "LABEL": "SIMULATED (kinematic stand-in; no physical robot in virtual round)",
+  "placed": 6,
+  "cycle_time_s_per_piece_median": 4.560307983860157,
+  "placement_seam_error_mm_median": 0.6348833452513607,
+  "grasp_attempts": 6,
+  "grasp_retries": 0,
+  "regrips": 0
+}

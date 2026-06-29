@@ -1,0 +1,149 @@
+# ============================================================================
+# Sandhi — SINGLE CONFIG FILE (the Sandhi design spec §15 quality bar)
+# Every threshold / weight / seed used anywhere in the pipeline lives here.
+# Nothing stochastic runs without a seed sourced from [seeds].
+# Values are committed (locked spec). Do not hand-tune to make a metric pass.
+# ============================================================================
+
+[seeds]
+# Deterministic seeds for every stochastic step (spec §15, §18).
+master = 20260627       # global master seed; per-set seeds derive from this
+dataset = 7             # dataset generation stream
+ransac = 101            # RANSAC inlier estimation stream
+sim = 909               # robot-in-the-loop placement-error injection stream
+
+[scale]
+# Imaging geometry (spec §5.3): 1080p over a 300 mm field ≈ 0.16 mm/px.
+field_mm = 300.0        # square work field side, millimetres
+mm_per_px = 0.16        # achieved resolution (spec §5.3 / §19)
+piece_top_plane_mm = 12.0  # calibration plane = fragment thickness (spec §4, §7.2)
+
+[dataset]
+# D2 — fracture generation (spec §7.2, the Sandhi design spec D2).
+n_sets = 12             # >= 10 required
+min_pieces = 6          # 6–8 pieces per set (spec §7.3, §19.1)
+max_pieces = 8
+max_dim_mm = 100.0      # fragment max dimension (spec §7.2)
+fragment_thickness_mm = 12.0
+crack_noise_amp_mm = 3.2     # crack-propagation displacement amplitude
+crack_noise_octaves = 7      # midpoint-displacement recursion depth
+crack_roughness = 0.82       # amplitude decay per octave (retains mid-freq detail)
+crack_amp_frac_cap = 0.24    # cap displacement amplitude at this fraction of edge length
+crack_hf_amp_mm = 1.0        # interlocking microstructure amplitude (shared seam => complementary)
+crack_hf_wavelen_mm = 5.0    # characteristic interlocking wavelength (random, band-limited)
+erosion_mm = 0.15           # SYMMETRIC inward erosion per side (<=0.2); shared-seam complementarity preserved
+missing_chips_min = 1       # 1–2 missing chips per set (spec §7.2)
+missing_chips_max = 2
+grip_edge_min_mm = 25.0     # preserved flat grip edge >= 25 mm (spec §7.2)
+scatter_margin_mm = 10.0    # gap when scattering pieces into the bed
+
+[segmentation]
+# D3 — segmentation (spec §8.2).
+amin_mm2 = 100.0        # reject blobs smaller than Amin = 100 mm^2
+threshold = 128         # backlit silhouette threshold (0..255); pieces black, bed white
+reject_frame_touch = true
+
+[features]
+# D3 — contour + curvature features (spec §8.3).
+ds_mm = 0.5             # even arc-length resample spacing
+curvature_sigma_mm = [1.0, 2.0]   # two-scale curvature smoothing (σ = {1,2} mm)
+# Edge classification (fracture vs original): a boundary segment is FRACTURE if
+# its curvature variance exceeds the threshold; ORIGINAL otherwise.
+edge_window_mm = 6.0    # sliding window length for local curvature variance
+fracture_curv_var_thresh = 0.008  # var(curvature[1/mm]) threshold, fracture if above
+min_edge_len_mm = 6.0   # merge edge segments shorter than this into neighbour
+corner_turn_deg = 75.0  # structural corner (Voronoi vertex) turning threshold
+corner_span_mm = 11.0   # arc span for tangent-turning (averages out teeth)
+corner_min_sep_mm = 4.0 # non-max-suppression separation between detected corners
+
+[matching]
+# D4 — pairwise geometric matcher (spec §9.1, §9.2 DP escalation, contact revamp).
+# method ∈ {contact, dp, xcorr}.  "contact" is the revamped default: it casts a
+# broad net of pose seeds (curvature/Hough + endpoint + DP), refines each with
+# ICP, and emits MULTIPLE candidate poses per fragment pair scored by physical
+# boundary-CONTACT length minus interpenetration. It is a RECALL-oriented
+# generator — true precision comes from the global consensus solver (§10). "dp"
+# and "xcorr" are kept for the ablation (benchmark/matcher_ablation.*).
+method = "contact"
+top_k = 5               # keep top k=5 candidates per fracture edge (dp/xcorr paths)
+# --- contact matcher (revamp) ---
+contact_tol_mm = 1.0        # boundary points within this are "in contact" (the seam band)
+contact_min_seam_mm = 11.0  # a candidate pose must contact over >= this arc length
+contact_max_gap_mm = 1.25   # max mean gap over the contact run (reject sloppy alignments)
+contact_pen_frac_max = 0.60 # reject if interpenetration length / contact length exceeds this
+contact_seeds_per_edge = 10 # broad seeding cap per fracture-edge pair (recall)
+contact_rot_grid_deg = 10   # rotation grid for the contact seeder
+pair_top_k = 5              # distinct candidate poses kept per FRAGMENT pair (multi-hypothesis)
+pose_dedup_mm = 2.0         # cluster candidate poses closer than this (mm) ...
+pose_dedup_deg = 2.0        # ... and this (deg) into one hypothesis
+contact_conf_scale_mm = 0.6 # gap→confidence soft scale for contact candidates
+xcorr_min_overlap_frac = 0.45  # min fractional overlap for curvature cross-correlation
+min_match_len_mm = 24.0 # a seam must align over >= this arc length (rejects short coincidental matches)
+# --- DP complementary-curvature matcher (§9.2) ---
+dp_gap_tol_mm = 1.5     # contiguous gap run may skip <= this arc length (= g/ds samples)
+dp_band_slack_mm = 3.0  # DP band half-width beyond the gap tolerance (=> O(N*band), <=20ms)
+dp_lambda = 1.0         # weight of the sigma=2 curvature term
+dp_gap_penalty = 0.35   # cost per skipped sample
+dp_match_curv_tol = 0.6 # |kappa_a + kappa_b_rev| reward threshold
+prune_turning_tol = 0.55  # coarse turning/length signature gate before running DP (fraction)
+n_seed_lags = 8         # seam-range candidates (per offset) refined by ICP
+tangent_step_tol_deg = 18.0  # max step in tangent-angle difference within a seam run
+rot_grid_deg = 10       # rotation grid step (deg) for the Hough seed search
+curv_agree_tol = 0.45   # |kappa_a - +/-kappa_b| agreement tolerance [1/mm] for seeding
+min_curv_corr = -1.1    # min curvature Pearson correlation over overlap (<-1 disables)
+icp_gate_schedule_mm = [4.0, 2.5, 1.6, 1.0]  # gate annealing to lock the seam
+icp_max_iter = 30
+icp_tol_mm = 1.0e-3
+overlap_bonus_weight = 0.15    # partial-overlap bonus weight in score
+# Score = mean boundary residual (mm) minus overlap_bonus_weight * overlap_fraction.
+# Lower score = better. Used to rank and to derive confidence.
+max_residual_mm = 3.0   # candidate pairs with residual above this are discarded
+confidence_residual_scale_mm = 1.4  # residual->confidence soft scale (correct seams clear tau)
+
+[solver]
+# D5 — global assembly solver (spec §10) — CONSENSUS ASSEMBLY revamp.
+# The solver no longer trusts per-pair scores. It (1) builds multi-hypothesis
+# relative poses, (2) scores each by CYCLE-CONSISTENCY support (true relative
+# poses compose to identity around loops; false ones do not), (3) grows the
+# assembly with a beam under a hard non-overlap constraint preferring
+# loop-closing additions, (4) relaxes all global poses to minimise seam
+# residual, and (5) leaves a flagged gap below the confidence floor.
+beam_width = 5          # top-N partial assemblies kept (beam search)
+n_seeds = 8            # multi-seed: highest-support seam hypotheses to seed from
+ransac_inlier_min = 0.55       # reject addition if RANSAC inlier ratio < this
+ransac_thresh_mm = 0.8         # inlier distance threshold
+overlap_area_frac_max = 0.02   # reject if Shapely overlap > 2% of piece area
+loop_closure_pos_mm = 2.5      # composed-transform agreement tolerance (loop closure)
+loop_closure_deg = 3.0         # generous — real fragments have more pose error
+cycle_pos_tol_mm = 2.5         # cycle-consistency: triangle closure position tolerance
+cycle_deg_tol = 3.0            # cycle-consistency: triangle closure angle tolerance
+relax_iters = 4                # global pose-relaxation sweeps (pose averaging, NOT bundle adj.)
+relax_contact_tol_mm = 1.5     # contact band used during pose relaxation
+tau_confidence_floor = 0.55    # below τ AND no consensus support: leave a gap (do NOT place)
+ambiguity_margin = 0.08        # if best vs 2nd-best confidence within this -> ambiguous
+
+[motion]
+# D9 — robot-in-the-loop simulator + protocol (spec §11, §16).
+baud = 115200
+travel_speed_mm_s = 120.0
+contact_speed_mm_s = 20.0
+park_xy_mm = [150.0, 290.0]    # PARK pose outside active imaging area
+place_open_loop_tol_mm = 1.5   # place open-loop to ~1–2 mm then vision-correct
+placement_error_sigma_mm = 0.6 # injected placement error (simulated body)
+placement_error_sigma_deg = 0.7
+grasp_fail_prob = 0.04         # simulated grasp miss probability
+max_grasp_retries = 2          # retry <= 2x then escalate (spec §11.1, §18)
+cycle_overhead_s = 1.2         # fixed per-piece overhead in the kinematic model
+
+[twin]
+# D7 — digital twin (spec §13).
+update_budget_ms = 200         # twin updates < 200 ms after each event
+canvas_px = 900
+heatmap_good = [40, 200, 90]   # high-confidence seam colour (RGB)
+heatmap_bad = [230, 70, 60]    # low-confidence seam colour (RGB)
+
+[paths]
+data_dir = "data"
+benchmark_dir = "benchmark"
+calibration_dir = "calibration"
+db_path = "db/sandhi.db"
